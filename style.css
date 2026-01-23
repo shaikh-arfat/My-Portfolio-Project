@@ -54,7 +54,7 @@ margin-bottom: 10px;
 .sidebar .profile h2{
     font-size: 15px;
     margin: 10px 0 2px;
-    color: rgb(55, 151, 156);
+    color: rgb(15, 199, 45);;
     text-align: center;
 }
 
@@ -85,8 +85,8 @@ margin-bottom: 10px;
 }
 
 .sidebar a:hover{
-    background: rgb(172, 164, 63);
-    color: #1e1e1e;
+    background: rgb(15, 199, 45);
+    color: aliceblue;
     font-weight: bold;
 }
 
@@ -128,10 +128,10 @@ color: rgb(15, 199, 45);
 }
 
 .btn{
-    background: rgb(112, 225, 225);
+    background: rgb(15, 199, 45);
     padding: 12px 25px;
     border-radius: 4px;
-    color: #000;
+    color: #dcd7d7;
     font-weight: bold;
     display: inline-block;
     margin-top: 10px;
@@ -140,7 +140,7 @@ color: rgb(15, 199, 45);
 }
 
 .btn:hover{
-    background: greenyellow;
+    background: rgb(15, 199, 45);
 }
 
 .about-section{
@@ -325,7 +325,7 @@ footer{
     margin-top: 50px;
     border-top: 1px soild #222;
     padding: 20px;
-    background-color: aquamarine;
+    background-color: rgb(104, 222, 124);
 
 }
 
