@@ -99,25 +99,25 @@ margin-bottom: 10px;
 
 /* ----------HERO-SECTION */
 .hero-section{
-background-image: url(portfolio-2.image.avif);
-text-align: center;
-background-position: center;
-padding: 40px 50px;
+    position: relative;
+    background-image: url(p2.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 40px 50px;
+    text-align: center;
+    z-index: 1;
 }
 
-.hero-section h1{
-    font-size: 32px;
-    color: #ccc;
-
-}
-
-.hero-section h2{
-    font-size: 36px;
-    margin: 10 0;
-}
-
- .highlight{
-color: rgb(15, 199, 45);
+/* Light overlay */
+.hero-section::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);  /* change opacity for light/dark */
+    z-index: -1;
 }
 
 .hero-section p{
@@ -127,7 +127,7 @@ color: rgb(15, 199, 45);
     color: #d0e3e0;
 }
 
-.btn{
+/* .btn{
     background: rgb(15, 199, 45);
     padding: 12px 25px;
     border-radius: 4px;
@@ -141,7 +141,7 @@ color: rgb(15, 199, 45);
 
 .btn:hover{
     background: rgb(15, 199, 45);
-}
+} */
 
 .about-section{
     padding: 60px 20px;
@@ -189,7 +189,7 @@ color: rgb(15, 199, 45);
 .stat-box small{
     color: #aaa;
     display: block;
-    font-size: 30px;
+    font-size: 22px;
     margin-top: 5px;
 }
 
@@ -243,28 +243,7 @@ color: rgb(15, 199, 45);
     margin-bottom: 40px;
 }
 
-.portfolio-grid{
-    display: grid;
-    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
-    gap: 20px;
-}
 
-.portfolio-grid img{
-    width: 100%;
-    border-radius: 8px;
-    transition: transform 0.3s ease;
-    cursor: pointer;
-}
-
-.portfolio-grid img:hover{
-    transform:  scale(1.05);
-}
-
-.portfolio-grid .caption{
-    text-align: center;
-    color: #aaa;
-    font-size: 14px;
-}
 
 
 /*CONTACT SECTION*/
@@ -281,7 +260,7 @@ padding: 20px 60px;
 }
 
 form{
-    max-width: 600px;
+    max-width: 500px;
     margin: 0 auto 30px;
     display: flex;
     flex-direction: column;
@@ -323,9 +302,10 @@ footer{
     text-align: center;
     color:#000;
     margin-top: 50px;
-    border-top: 1px soild #222;
+    border-top: 1px solid #222;
     padding: 20px;
     background-color: rgb(104, 222, 124);
+    
 
 }
 
